@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+
+data/
+outputs/embeddings/
+outputs/faiss/
+outputs/anomalies/
+outputs/clusters/
+outputs/statistics/
+outputs/retrieval/
